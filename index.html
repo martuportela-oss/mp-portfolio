@@ -554,6 +554,8 @@
   .contact-link:hover .contact-link-arrow { transform: translate(4px, -4px); color: var(--accent); }
 
   .contact-form { display: flex; flex-direction: column; }
+  .contact-intro { font-family: var(--serif); font-size: 1.5rem; line-height: 1.45; color: var(--text); max-width: 25rem; }
+  .contact-note { margin-top: 1rem; font-size: 0.8rem; line-height: 1.6; color: var(--muted); }
   .form-group {
     position: relative;
     border-bottom: 1px solid var(--border);
@@ -601,7 +603,8 @@
     cursor: none;
     transition: all 0.28s ease;
   }
-  .btn-send:hover { background: var(--accent); color: var(--bg); }
+  a.btn-send { display: inline-block; text-decoration: none; max-width: 100%; text-align: center; }
+  .btn-send:hover, .btn-send:focus-visible { background: var(--accent); color: var(--bg); }
 
   /* â”€â”€ Footer â”€â”€ */
   footer {
@@ -1030,23 +1033,9 @@
       </div>
     </div>
     <div class="contact-form">
-      <div class="form-group">
-        <label>Nombre</label>
-        <input type="text" placeholder="Tu nombre completo">
-      </div>
-      <div class="form-group">
-        <label>Email</label>
-        <input type="email" placeholder="tu@email.com">
-      </div>
-      <div class="form-group">
-        <label>Proyecto</label>
-        <input type="text" placeholder="Tipo de proyecto">
-      </div>
-      <div class="form-group">
-        <label>Mensaje</label>
-        <textarea placeholder="Contame sobre tu proyecto, plazos, y lo que necesitás..."></textarea>
-      </div>
-      <button class="btn-send" onclick="this.textContent='¡Enviado! ✦'; this.style.background='var(--accent)'; this.style.color='var(--bg)';">Enviar mensaje</button>
+      <p class="contact-intro">Contame sobre tu proyecto, tus plazos y lo que necesitás.</p>
+      <a class="btn-send" href="mailto:martuportela@gmail.com?subject=Consulta%20desde%20mi%20portfolio">Escribime por email ↗</a>
+      <p class="contact-note">Se abrirá tu aplicación de correo para escribir y enviar el mensaje.</p>
     </div>
   </div>
 </section>
